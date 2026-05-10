@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# MRNet volumes (large; obtain separately — see README)
+train/
+valid/
+*.npy
+
+# Checkpoints (regenerate with train.py; optional Git LFS if you need them in-repo)
+checkpoints/*.pt
+checkpoints/*.pth

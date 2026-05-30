@@ -18,8 +18,18 @@ __pycache__/
 # MRNet volumes (large; obtain separately — see README)
 train/
 valid/
+kneedata/
 *.npy
 
 # Checkpoints (regenerate with train.py; optional Git LFS if you need them in-repo)
 checkpoints/*.pt
 checkpoints/*.pth
+
+# Local run artifacts
+logs/
+results/
+*.pt
+*.pth
+
+# Editor workspace
+*.code-workspace

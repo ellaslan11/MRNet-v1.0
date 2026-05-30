@@ -1,0 +1,33 @@
+Traceback (most recent call last):
+  File "/scratch/users/alee0101/train_resnet_attention_transformer.py", line 431, in <module>
+    main()
+  File "/scratch/users/alee0101/train_resnet_attention_transformer.py", line 343, in main
+    model = ResNetAttentionTransformer(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/users/alee0101/train_resnet_attention_transformer.py", line 120, in __init__
+    self.encoder = ResNet18SliceEncoder(
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/users/alee0101/train_resnet_attention_transformer.py", line 49, in __init__
+    net = resnet18(weights=weights)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/users/alee0101/py_pkgs/torchvision/models/_utils.py", line 142, in wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/scratch/users/alee0101/py_pkgs/torchvision/models/_utils.py", line 228, in inner_wrapper
+    return builder(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/users/alee0101/py_pkgs/torchvision/models/resnet.py", line 705, in resnet18
+    return _resnet(BasicBlock, [2, 2, 2, 2], weights, progress, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/users/alee0101/py_pkgs/torchvision/models/resnet.py", line 301, in _resnet
+    model.load_state_dict(weights.get_state_dict(progress=progress, check_hash=True))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/users/alee0101/py_pkgs/torchvision/models/_api.py", line 91, in get_state_dict
+    return load_state_dict_from_url(self.url, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/users/alee0101/py_pkgs/torch/hub.py", line 881, in load_state_dict_from_url
+    os.makedirs(model_dir, exist_ok=True)
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 225, in makedirs
+OSError: [Errno 122] Disk quota exceeded: '/home/users/alee0101/.cache/torch'

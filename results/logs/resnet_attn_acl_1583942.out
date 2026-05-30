@@ -1,0 +1,1 @@
+device=cuda data_root=/home/users/alee0101/MRNet-v1.0/kneedata task=acl plane=sagittal

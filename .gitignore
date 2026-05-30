@@ -27,7 +27,8 @@ checkpoints/*.pth
 
 # Local run artifacts
 logs/
-results/
+!results/logs/
+!results/logs/**
 *.pt
 *.pth
 

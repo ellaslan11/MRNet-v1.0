@@ -1,0 +1,25 @@
+device=cuda data_root=/home/users/alee0101/MRNet-v1.0/kneedata task=acl plane=axial
+freezing ResNet backbone for first 3 epochs
+epoch=1 train_loss=1.1944 train_acc=53.65% valid_loss=1.1215 valid_acc=21.43% valid_auc=0.7666
+epoch=2 train_loss=1.1069 train_acc=53.15% valid_loss=1.0780 valid_acc=80.16% valid_auc=0.7557
+epoch=3 train_loss=1.1295 train_acc=54.05% valid_loss=1.0762 valid_acc=21.43% valid_auc=0.7815
+unfroze ResNet backbone
+epoch=4 train_loss=1.0478 train_acc=58.44% valid_loss=0.8556 valid_acc=84.92% valid_auc=0.8156
+epoch=5 train_loss=0.8374 train_acc=76.32% valid_loss=0.9410 valid_acc=82.54% valid_auc=0.8268
+epoch=6 train_loss=0.6463 train_acc=83.12% valid_loss=0.9215 valid_acc=81.75% valid_auc=0.7920
+epoch=7 train_loss=0.3945 train_acc=90.21% valid_loss=1.2860 valid_acc=80.16% valid_auc=0.7942
+epoch=8 train_loss=0.2581 train_acc=94.51% valid_loss=1.2794 valid_acc=81.75% valid_auc=0.8245
+epoch=9 train_loss=0.1435 train_acc=96.40% valid_loss=1.6168 valid_acc=84.13% valid_auc=0.8268
+epoch=10 train_loss=0.1252 train_acc=97.60% valid_loss=1.2847 valid_acc=84.92% valid_auc=0.8257
+epoch=11 train_loss=0.0567 train_acc=98.90% valid_loss=2.8419 valid_acc=84.92% valid_auc=0.8234
+epoch=12 train_loss=0.0605 train_acc=98.70% valid_loss=3.2930 valid_acc=82.54% valid_auc=0.8406
+epoch=13 train_loss=0.1299 train_acc=97.00% valid_loss=2.2930 valid_acc=81.75% valid_auc=0.7684
+epoch=14 train_loss=0.0373 train_acc=98.80% valid_loss=4.0223 valid_acc=84.13% valid_auc=0.7969
+epoch=15 train_loss=0.0752 train_acc=98.10% valid_loss=3.4929 valid_acc=83.33% valid_auc=0.8114
+epoch=16 train_loss=0.0583 train_acc=99.50% valid_loss=2.1934 valid_acc=84.92% valid_auc=0.8477
+epoch=17 train_loss=0.0990 train_acc=98.10% valid_loss=2.2062 valid_acc=84.13% valid_auc=0.8201
+epoch=18 train_loss=0.0263 train_acc=99.20% valid_loss=3.0958 valid_acc=84.13% valid_auc=0.8167
+epoch=19 train_loss=0.0108 train_acc=99.70% valid_loss=3.8635 valid_acc=84.13% valid_auc=0.7815
+epoch=20 train_loss=0.0945 train_acc=98.50% valid_loss=1.2453 valid_acc=82.54% valid_auc=0.8391
+saved_checkpoint=/scratch/users/alee0101/mrnet_checkpoints/resnet_attention_transformer_acl_axial_best.pt
+saved_metrics=/scratch/users/alee0101/mrnet_checkpoints/resnet_attention_transformer_acl_axial_metrics.json

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/scratch/users/alee0101/train_slice_transformer.py", line 26, in <module>
+    from config import DEFAULT_SEED, ROOT_DIR, SPLITS_JSON, get_device, set_seed
+ModuleNotFoundError: No module named 'config'

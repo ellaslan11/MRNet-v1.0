@@ -1,0 +1,23 @@
+device=cuda data_root=/home/users/alee0101/MRNet-v1.0/kneedata task=acl plane=sagittal
+epoch=1 train_loss=1.1847 train_acc=51.55% valid_loss=1.0925 valid_acc=27.78% valid_auc=0.6270
+epoch=2 train_loss=1.1169 train_acc=51.95% valid_loss=1.0538 valid_acc=77.78% valid_auc=0.7441
+epoch=3 train_loss=1.0818 train_acc=57.74% valid_loss=1.0081 valid_acc=57.14% valid_auc=0.7606
+epoch=4 train_loss=1.0620 train_acc=62.24% valid_loss=1.0996 valid_acc=21.43% valid_auc=0.7344
+epoch=5 train_loss=1.0449 train_acc=62.54% valid_loss=1.1410 valid_acc=35.71% valid_auc=0.7314
+epoch=6 train_loss=1.0254 train_acc=62.14% valid_loss=1.0130 valid_acc=54.76% valid_auc=0.7501
+epoch=7 train_loss=0.9999 train_acc=63.54% valid_loss=0.9903 valid_acc=77.78% valid_auc=0.7516
+epoch=8 train_loss=0.9998 train_acc=65.23% valid_loss=0.9255 valid_acc=76.98% valid_auc=0.7782
+epoch=9 train_loss=0.9866 train_acc=66.93% valid_loss=0.9732 valid_acc=59.52% valid_auc=0.7666
+epoch=10 train_loss=0.9680 train_acc=68.13% valid_loss=0.9870 valid_acc=75.40% valid_auc=0.7606
+epoch=11 train_loss=0.9868 train_acc=68.23% valid_loss=0.9276 valid_acc=66.67% valid_auc=0.7752
+epoch=12 train_loss=0.9872 train_acc=64.74% valid_loss=0.9526 valid_acc=77.78% valid_auc=0.7763
+epoch=13 train_loss=0.9754 train_acc=67.53% valid_loss=0.9019 valid_acc=74.60% valid_auc=0.7789
+epoch=14 train_loss=0.9568 train_acc=69.83% valid_loss=0.9619 valid_acc=57.14% valid_auc=0.7823
+epoch=15 train_loss=0.9473 train_acc=70.03% valid_loss=0.9134 valid_acc=77.78% valid_auc=0.7841
+epoch=16 train_loss=0.9628 train_acc=68.03% valid_loss=1.3286 valid_acc=25.40% valid_auc=0.7744
+epoch=17 train_loss=0.9229 train_acc=68.63% valid_loss=1.0083 valid_acc=78.57% valid_auc=0.7422
+epoch=18 train_loss=0.9403 train_acc=69.23% valid_loss=1.1186 valid_acc=80.16% valid_auc=0.7838
+epoch=19 train_loss=0.9065 train_acc=72.63% valid_loss=1.0313 valid_acc=78.57% valid_auc=0.7770
+epoch=20 train_loss=0.9268 train_acc=73.13% valid_loss=0.9510 valid_acc=76.98% valid_auc=0.7897
+saved_checkpoint=/scratch/users/alee0101/mrnet_checkpoints/slice_transformer_acl_sagittal_best.pt
+saved_metrics=/scratch/users/alee0101/mrnet_checkpoints/slice_transformer_acl_sagittal_metrics.json
